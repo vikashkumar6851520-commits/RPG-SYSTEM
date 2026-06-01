@@ -1,0 +1,6 @@
+{
+  "name": "Evolution System",
+  "description": "A Real-Life AI-Powered Solo Leveling Inspired Human Evolution RPG designed to help you visually track, gamify, and optimize real-life personal and emotional growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

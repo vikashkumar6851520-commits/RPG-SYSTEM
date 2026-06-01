@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Star/Diamond Outer Shield -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,16 L88,38 L88,72 L54,94 L20,72 L20,38 Z M54,23 L26,41 L26,69 L54,87 L82,69 L82,41 Z" />
+    <!-- Inner glowing leveling shard -->
+    <path
+        android:fillColor="#9151FF"
+        android:pathData="M54,32 L72,48 L64,72 L54,64 L44,72 L36,48 Z" />
+    <!-- Focal cores white element -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42 L62,52 L54,60 L46,52 Z" />
+</vector>
